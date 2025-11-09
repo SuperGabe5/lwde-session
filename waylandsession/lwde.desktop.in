@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Exec=startlwde
+TryExec=startlwde
+DesktopNames=LWDE
+
+#TRANSLATIONS_DIR=translations
